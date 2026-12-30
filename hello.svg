@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="68" viewBox="0 0 900 68" font-family="Arial, sans-serif"><title>Hi, I'm Tomás Álvarez Gómez</title>
+<style>
+@keyframes reveal{from{width:0}to{width:490px}}
+@keyframes blink{50%{opacity:0}}
+#mask{animation:reveal 1.8s steps(26) forwards}
+#cursor{animation:blink .85s step-end 3}
+@media(prefers-reduced-motion:reduce){#mask,#cursor{animation:none}}
+</style>
+<rect width="900" height="68" rx="12" fill="#0a1129"/>
+<clipPath id="window"><rect id="mask" x="227" y="0" width="490" height="68"/></clipPath>
+<g font-family="DejaVu Sans Mono, monospace" font-size="28" font-weight="bold">
+<text x="187" y="44" fill="#32dcec">&gt;</text>
+<text x="227" y="44" clip-path="url(#window)" fill="#f6f7ff">Hi, I'm Tomás Álvarez Gómez<tspan id="cursor" fill="#b196ff">_</tspan></text></g></svg>

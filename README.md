@@ -1,43 +1,40 @@
-![ATLOVM · Software Developer](./banner.png)
+![ATLOVM • Software Developer](./atlovm.png)
 
-<h2 align="center">👋 Hola, soy Tomás Álvarez Gómez</h2>
+![Hi, I'm Tomás Álvarez Gómez](./hello.svg)
 
-<p align="center">
-  📍 Chiapas, México &nbsp; · &nbsp; 🟢 Disponible para oportunidades junior
-</p>
+<p align="center"><b>Backend development</b> &nbsp; · &nbsp; Chiapas, Mexico &nbsp; · &nbsp; 🟢 Open to junior roles</p>
 
-Soy egresado de Ingeniería en Desarrollo y Tecnologías de Software. Me gusta construir aplicaciones web y diseñar lo que ocurre detrás de cada pantalla, desde las reglas del negocio hasta las consultas a la base de datos.
+I'm a software engineering graduate from **Universidad Autónoma de Chiapas**. I build web applications with **Python and Java**. Working at an auto parts counter taught me to start with the words people actually use, then design the data model around what they need to find.
 
-<h3 align="center">Tecnologías que utilizo</h3>
+**Currently exploring** &nbsp; Modular Flask applications, relational data modeling and search.
 
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,java,flask,spring,mysql,git,ubuntu" alt="Python, Java, Flask, Spring, MySQL, Git y Ubuntu" width="400"></a>
-</p>
+## Tech stack
 
-<p align="center">
-  <sub>Python &nbsp; · &nbsp; Java &nbsp; · &nbsp; Flask &nbsp; · &nbsp; Spring Boot &nbsp; · &nbsp; MySQL &nbsp; · &nbsp; Git &nbsp; · &nbsp; Ubuntu</sub>
-</p>
+![Languages: Python, Java, JavaScript. Backend and data: Flask, Spring Boot, MySQL. Frontend: HTML5, CSS3, Bootstrap. Tools: Git, GitHub, VS Code, Ubuntu.](./stack.svg)
 
-## 🚀 Proyectos destacados
+## GitHub activity
 
-### 🚙 DAINOCO · Inventario y ventas para refaccionarias
-
-🟡 **En desarrollo** &nbsp; · &nbsp; `Python` `Flask` `MySQL` `Jinja`
-
-En la refaccionaria donde trabajo, un cliente puede pedir «balatas para un Tsuru 2015» sin saber el código de la pieza. Esa consulta me inspiró a crear DAINOCO.
-
-- **Ya funciona** · Registro de productos con fotos, precios y existencias, además de acceso por roles.
-- **Siguiente paso** · Relacionar las piezas con los vehículos compatibles para buscarlas por modelo y año.
-
-<!-- Añade aquí el siguiente proyecto con su enlace, tecnologías y estado. -->
-
----
+[![Contribution activity over the past month](https://github-readme-activity-graph.vercel.app/graph?username=ATLOVM&bg_color=090e24&color=99e8fa&line=7b72ff&point=25e9eb&area=true&hide_border=true&hide_title=true)](https://github.com/ATLOVM?tab=overview)
 
 <details>
-<summary>🌐 English overview</summary>
+<summary>More GitHub stats</summary>
 
-I'm Tomás, a software engineering graduate based in Chiapas, Mexico. I build web applications with Python and Java and enjoy working on backend logic and database design. I'm open to junior software development roles.
+![Followers](https://img.shields.io/github/followers/ATLOVM?style=flat-square&color=6043cc&labelColor=111934)
+![Stars](https://img.shields.io/github/stars/ATLOVM?style=flat-square&color=6043cc&labelColor=111934)
 
-My work at an auto parts store inspired **DAINOCO**, an inventory and sales application built with Flask and MySQL. I'm adding vehicle compatibility so staff can find parts by model and year.
+</details>
+
+## Let's connect
+
+I'm looking for a junior role where I can work on backend services and databases.
+
+[**✉ Email me**](mailto:tomas.alvarez.dev77@gmail.com) &nbsp; · &nbsp; [**↗ Explore my repositories**](https://github.com/ATLOVM?tab=repositories)
+
+<details>
+<summary>Sobre mí en español</summary>
+
+Soy egresado de Ingeniería en Desarrollo y Tecnologías de Software de la Universidad Autónoma de Chiapas. Desarrollo aplicaciones web con Python y Java. Me interesa cómo organizar los datos para que encontrar información sea tan sencillo como pedirla en el mostrador.
+
+Busco una oportunidad como desarrollador junior en un equipo que trabaje con aplicaciones web y bases de datos.
 
 </details>
