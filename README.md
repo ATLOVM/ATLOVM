@@ -1,36 +1,43 @@
 ![ATLOVM · Software Developer](./banner.png)
 
-# Tomás Álvarez Gómez
+<h2 align="center">👋 Hola, soy Tomás Álvarez Gómez</h2>
 
-Chiapas, México · Abierto a oportunidades de desarrollo de software junior
+<p align="center">
+  📍 Chiapas, México &nbsp; · &nbsp; 🟢 Disponible para oportunidades junior
+</p>
 
-Soy egresado de Ingeniería en Desarrollo y Tecnologías de Software. Me gusta entender cómo trabaja la gente y convertir las tareas que se repiten a diario en herramientas fáciles de usar.
+Soy egresado de Ingeniería en Desarrollo y Tecnologías de Software. Me gusta construir aplicaciones web y diseñar lo que ocurre detrás de cada pantalla, desde las reglas del negocio hasta las consultas a la base de datos.
 
-Me interesa especialmente el backend, desde el diseño de una base de datos hasta la forma en que una aplicación organiza sus reglas de negocio.
+<h3 align="center">Tecnologías que utilizo</h3>
 
-**Lenguajes** · Python y Java  
-**Desarrollo web** · Flask, Spring Boot y Jinja  
-**Datos y herramientas** · MySQL, Git y Ubuntu
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,java,flask,spring,mysql,git,ubuntu" alt="Python, Java, Flask, Spring, MySQL, Git y Ubuntu" width="400"></a>
+</p>
 
-## Proyectos destacados
+<p align="center">
+  <sub>Python &nbsp; · &nbsp; Java &nbsp; · &nbsp; Flask &nbsp; · &nbsp; Spring Boot &nbsp; · &nbsp; MySQL &nbsp; · &nbsp; Git &nbsp; · &nbsp; Ubuntu</sub>
+</p>
 
-### DAINOCO
+## 🚀 Proyectos destacados
 
-*En desarrollo · Python, Flask y MySQL*
+### 🚙 DAINOCO · Inventario y ventas para refaccionarias
 
-En la refaccionaria donde trabajo, una consulta suele empezar con el modelo de un auto y el nombre de una pieza. Estoy creando un sistema de inventario y ventas para atender esas consultas desde el mostrador.
+🟡 **En desarrollo** &nbsp; · &nbsp; `Python` `Flask` `MySQL` `Jinja`
 
-Ya puedo registrar productos con foto, precio y existencias. El siguiente paso es relacionar cada pieza con los vehículos compatibles para poder buscar, por ejemplo, `balatas Tsuru 2015`.
+En la refaccionaria donde trabajo, un cliente puede pedir «balatas para un Tsuru 2015» sin saber el código de la pieza. Esa consulta me inspiró a crear DAINOCO.
 
-<!-- Para añadir otro proyecto, incluye aquí un encabezado de nivel 3, el estado, las tecnologías y una breve descripción. Enlaza el repositorio cuando sea público. -->
+- **Ya funciona** · Registro de productos con fotos, precios y existencias, además de acceso por roles.
+- **Siguiente paso** · Relacionar las piezas con los vehículos compatibles para buscarlas por modelo y año.
+
+<!-- Añade aquí el siguiente proyecto con su enlace, tecnologías y estado. -->
 
 ---
 
 <details>
-<summary>English overview</summary>
+<summary>🌐 English overview</summary>
 
-I'm Tomás, a software engineering graduate based in Chiapas, Mexico. I build web applications with Python and Java, with a focus on backend development and database design. I'm open to junior software development roles.
+I'm Tomás, a software engineering graduate based in Chiapas, Mexico. I build web applications with Python and Java and enjoy working on backend logic and database design. I'm open to junior software development roles.
 
-My work at an auto parts store inspired **DAINOCO**, an inventory and sales system built with Flask and MySQL. It already tracks products, prices and stock. Next, I'm adding vehicle compatibility so staff can search for parts by model and year.
+My work at an auto parts store inspired **DAINOCO**, an inventory and sales application built with Flask and MySQL. I'm adding vehicle compatibility so staff can find parts by model and year.
 
 </details>
